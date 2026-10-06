@@ -866,6 +866,34 @@
     }
   },
   {
+    "id": "mvista-4d",
+    "title": "MVISTA-4D: View-Consistent 4D World Model with Test-Time Action Inference for Robotic Manipulation",
+    "subtitle": "让多视角 RGB-D 未来提供几何线索，再在测试时反演轨迹动作",
+    "summary": "MVISTA-4D将 RGB-D 局部融合、极线约束的可变形跨视角注意力和相机 token 接入视频 DiT，生成可融合的多视角 4D 未来；随后优化低维轨迹 latent，并以点云残差逆动力学校正动作。报告拆解其训练、离线延迟与实机证据，并明确动作接口、控制频率和官方代码尚未公开验证的边界。",
+    "authors": "Jiaxu Wang, Yicheng Jiang, Tianlun He, Jingkai Sun, Qiang Zhang, Junhao He, Jiahang Cao, Zesen Gan, Mingyuan Sun, Qiming Shao, Xiangyu Yue",
+    "category": "WAM",
+    "tags": [
+      "多视角4D",
+      "RGB-D",
+      "几何一致性",
+      "测试时优化",
+      "残差逆动力学"
+    ],
+    "published": "2026-02-10",
+    "added": "2026-10-07",
+    "source": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2602.09878",
+    "htmlPath": "papers/mvista-4d.html",
+    "demo": false,
+    "featured": false,
+    "previewImage": {
+      "src": "papers/previews/mvista-4d-architecture.png",
+      "alt": "MVISTA-4D 论文图1：多视角 RGB-D 生成、轨迹 latent 与残差逆动力学的主流程",
+      "sourceLabel": "论文图 1 · 第4页",
+      "sourceUrl": "https://arxiv.org/pdf/2602.09878v2#page=4"
+    }
+  },
+  {
     "id": "saydreamact",
     "title": "Say, Dream, and Act: Learning Video World Models for Instruction-Driven Robot Manipulation",
     "subtitle": "Dream4manip：以想象轨迹引导动作，用真实观测持续纠偏",
