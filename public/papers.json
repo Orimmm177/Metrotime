@@ -920,5 +920,33 @@
       "sourceLabel": "论文图1 · 第3页",
       "sourceUrl": "https://arxiv.org/pdf/2602.10717v1#page=3"
     }
+  },
+  {
+    "id": "vla-jepa",
+    "title": "VLA-JEPA: Enhancing Vision-Language-Action Model with Latent World Model",
+    "subtitle": "用未来潜在状态监督当前决策：架构、训练与鲁棒性证据",
+    "summary": "以冻结 V-JEPA2 提供未来潜在状态目标，用当前图文学习潜在动作，再由 flow-matching 头输出机器人动作。重点分析训练期世界模型、推理期动作路径、LIBERO-Plus 鲁棒性收益、SimplerEnv 负迁移及代码复现差异。",
+    "authors": "Jingwen Sun, Wenyao Zhang, Zekun Qi, Shaojie Ren, Zezhi Liu, Hanxin Zhu, Guangzhong Sun, Xin Jin, Zhibo Chen",
+    "category": "WAM",
+    "tags": [
+      "JEPA",
+      "潜在动作",
+      "人类视频",
+      "Flow Matching",
+      "鲁棒性"
+    ],
+    "published": "2026-02-10",
+    "added": "2026-10-08",
+    "source": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2602.10098",
+    "htmlPath": "papers/vla-jepa.html",
+    "featured": false,
+    "demo": false,
+    "previewImage": {
+      "src": "papers/previews/vla-jepa-architecture.png",
+      "alt": "VLA-JEPA 论文图 2：人类视频潜在状态对齐、共享 VLM 与机器人动作头的协作",
+      "sourceLabel": "论文图 2，第 4 页",
+      "sourceUrl": "https://arxiv.org/pdf/2602.10098v2"
+    }
   }
 ]
