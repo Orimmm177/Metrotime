@@ -4,7 +4,7 @@ Metrotime 首页是 **arXiv 每日论文速递**。按公告日期查看新论�
 
 ## 更新速递
 
-1. 核对 arXiv 的 [机器人](https://arxiv.org/list/cs.RO/new)、[AI](https://arxiv.org/list/cs.AI/new)、[机器学习](https://arxiv.org/list/cs.LG/new)、[自然语言处理](https://arxiv.org/list/cs.CL/new) 和 [计算机视觉](https://arxiv.org/list/cs.CV/new) 新公告，缺期时参考各分类的 recent 页面。以新投稿为主，排除修订和重复编号，阅读摘要后按主题精选约 12 篇。
+1. 核对 arXiv 的 [机器人](https://arxiv.org/list/cs.RO/new)、[AI](https://arxiv.org/list/cs.AI/new)、[机器学习](https://arxiv.org/list/cs.LG/new)、[自然语言处理](https://arxiv.org/list/cs.CL/new) 和 [计算机视觉](https://arxiv.org/list/cs.CV/new) 新公告，缺期时参考各分类的 recent 页面。以新投稿为主，排除修订和重复编号，阅读摘要后，每个公告日至少收录 30 篇不同的新论文，三个方向各争取 10 篇以上。数量不足时继续检索同日相关分类，核实后仍不足则注明实际数量与原因，不用旧文或重复条目补数。
 2. 每个公告日新增一个 `src/daily/YYYY-MM-DD.json` 文件。文件名使用 arXiv 列表标明的公告日期，可能晚于 v1 提交日期。无新增时保留上期，抓取失败时报告失败，不生成空期或使用旧内容填充。
 3. 参照 [首期数据](src/daily/2026-12-21.json)，使用 JSON 数组。每条包含以下字段。
 

@@ -24,6 +24,54 @@
     "summary": "DexPrism 在训练时用示范中的后续画面教策略预判手臂和手指的运动、修正动作速度，部署时无需未来帧。"
   },
   {
+    "category": "机器人与具身智能",
+    "id": "2612.29497",
+    "title": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
+    "summary": "EdgeRunner 先编写并测试机器人技能程序，再把强化学习的训练预算集中到程序尚未解决的子任务上。"
+  },
+  {
+    "category": "机器人与具身智能",
+    "id": "2612.29536",
+    "title": "Hyper-Dynamic Robot Manipulation",
+    "summary": "研究者让机器人先通过观察学习物体接触前的运动规律，再在仿真中用强化学习练习如何快速响应，减少对高速遥操作示范的依赖。"
+  },
+  {
+    "category": "机器人与具身智能",
+    "id": "2612.29622",
+    "title": "SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation",
+    "summary": "SAM-FoundationX 将文本引导的物体分割、立体测深与 CAD 模型配准结合起来，无需针对目标物体微调就能估计六自由度位姿。"
+  },
+  {
+    "category": "机器人与具身智能",
+    "id": "2612.29877",
+    "title": "PrefNBV: Learning Next-Best-View Policy from Vision-Language Model Preferences for Robotic Grasping",
+    "summary": "PrefNBV 用视觉语言模型对抓取视角的偏好训练轻量网络，让机器人在目标被遮挡时直接预测下一个观察位置。"
+  },
+  {
+    "category": "机器人与具身智能",
+    "id": "2612.29886",
+    "title": "GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation",
+    "summary": "GeoFirst 先让世界动作模型预测具有真实尺度的深度并对齐不同相机的几何信息，再联合训练动作预测，使操作策略更能适应视角变化。"
+  },
+  {
+    "category": "机器人与具身智能",
+    "id": "2612.29910",
+    "title": "EventVLA: Where Actions Meet the World",
+    "summary": "EventVLA 让双臂分别预测下次夹爪开合时工具中心的三维位置，帮助策略学准抓取和放置等关键接触点。"
+  },
+  {
+    "category": "机器人与具身智能",
+    "id": "2612.29980",
+    "title": "InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
+    "summary": "InterHarness 让编程智能体组合技能并在仿真中检验抓握和全身动作，无需人工示范即可生成适合特定人形机器人的移动操作数据。"
+  },
+  {
+    "category": "机器人与具身智能",
+    "id": "2612.30045",
+    "title": "TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models",
+    "summary": "TacFRS 保持预训练 VLA 的参数不变，在两次视觉决策之间用高频触觉和本体感知反馈实时修正动作。"
+  },
+  {
     "category": "人工智能算法",
     "id": "2612.29520",
     "title": "Post-training World Models for Control",
@@ -48,6 +96,42 @@
     "summary": "研究者用不动点迭代统一描述多种动量方法，并提出对动量再次累积动量的 M2 优化器，在大模型训练中验证了效果。"
   },
   {
+    "category": "人工智能算法",
+    "id": "2612.29460",
+    "title": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
+    "summary": "CMoE 用可学习矩阵的特征值分配专家，并通过对比训练鼓励专家分工，缓解连续控制中少数专家垄断任务的问题。"
+  },
+  {
+    "category": "人工智能算法",
+    "id": "2612.29462",
+    "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
+    "summary": "研究者发现，在检索键和步长固定时，若快速模型的输出对参数呈线性，各次写入可直接相加，而非线性可能让较早的更新改变后续写入。"
+  },
+  {
+    "category": "人工智能算法",
+    "id": "2612.29495",
+    "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
+    "summary": "TTS-Route 按问题选择模型和推理策略，再根据验证器的反馈调整后续计算，在总预算内把更多算力分给需要深入推理的问题。"
+  },
+  {
+    "category": "人工智能算法",
+    "id": "2612.29580",
+    "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
+    "summary": "研究者发现 bf16 舍入会抹掉混合推理模型循环状态的细小更新，导致生成难以停止，而仅对这些更新使用随机舍入就能恢复主实验中的精度。"
+  },
+  {
+    "category": "人工智能算法",
+    "id": "2612.29596",
+    "title": "Generative Prompting with Diffusion for Recurring-Domain Continual Adaptation",
+    "summary": "DiffPrompt 根据当前批次数据用扩散模型生成适合该环境的提示，让冻结的基础模型在不同环境反复切换时无需持续更新参数。"
+  },
+  {
+    "category": "人工智能算法",
+    "id": "2612.29701",
+    "title": "Semi-Implicit Belief Approximation with Learned Transport and Reweighting for POMDPs",
+    "summary": "GBVI 通过移动概率质量和调整候选状态的权重，让智能体在长时间缺少有效观测时保留多种可能，并在新线索出现后迅速修正判断。"
+  },
+  {
     "category": "大模型与多模态",
     "id": "2612.29567",
     "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
@@ -70,5 +154,41 @@
     "id": "2612.29871",
     "title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
     "summary": "研究者让五道数学题共享一个回答预算，模型自行分配推理长度，在 GSM8K-Quiz 上以相近的准确率节省了约一半的词元。"
+  },
+  {
+    "category": "大模型与多模态",
+    "id": "2612.30020",
+    "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+    "summary": "KNIT 用段落间共享的实体串起多跳问答的证据链，找回因与问题字面关联较弱而被常规检索漏掉的关键段落。"
+  },
+  {
+    "category": "大模型与多模态",
+    "id": "2612.30115",
+    "title": "Why Does Rewriting Pretraining Data Improve Generalization?",
+    "summary": "研究者通过受控实验发现，改写预训练文本会改变模型需要预测的内容，让有限算力下原本难以提取的信息更容易被学到。"
+  },
+  {
+    "category": "大模型与多模态",
+    "id": "2612.30164",
+    "title": "DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling",
+    "summary": "DARL 在保留已验证标记前缀的同时，用扩散模型并行预测后续片段，以加快复杂文档向结构化标记文本的转换。"
+  },
+  {
+    "category": "大模型与多模态",
+    "id": "2612.30181",
+    "title": "MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay",
+    "summary": "MemRetain 用历史问题检查更新后的对话记忆，并优先重测不同训练轨迹中回答差异大的问题，减少模型在整理记忆时遗忘旧事实的情况。"
+  },
+  {
+    "category": "大模型与多模态",
+    "id": "2612.30417",
+    "title": "DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models",
+    "summary": "DiffAR 先并行编码被遮盖的文本块，再在块内逐词生成，十亿参数版本在六项任务平均成绩与 GPT-1B 持平时实现了约 1.97 倍的解码速度。"
+  },
+  {
+    "category": "大模型与多模态",
+    "id": "2612.30423",
+    "title": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
+    "summary": "研究者让搜索智能体在候选路径足够多样时停止扩展，在所测任务中只用标准束搜索约五分之一的词元就达到了相近的准确率。"
   }
 ]
