@@ -1,0 +1,74 @@
+.sidebar { overflow-y: auto; }
+.daily { max-width: 1120px; margin: 0 auto 48px; }
+.daily-heading, .daily-tools, .daily-date, .daily-group h2, .daily-link {
+  display: flex;
+  align-items: center;
+}
+.daily-heading, .daily-tools { justify-content: space-between; gap: 18px; }
+.daily-heading h1 { margin: 8px 0 0; font-size: 32px; font-weight: 600; color: #37323f; }
+.daily-heading .eyebrow { color: #746192; }
+.daily-date { position: relative; gap: 8px; font-size: 13px; color: #736a80; }
+.daily-date select {
+  appearance: none;
+  padding: 9px 31px 9px 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd9e2;
+  color: #41384f;
+  background: #fff;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.daily-date svg:last-child { pointer-events: none; position: absolute; right: 10px; }
+.daily-tools { margin: 26px 0 30px; flex-wrap: wrap; }
+.daily-tools .filter-tabs button { color: #696173; padding: 9px 12px; font-size: 14px; }
+.daily-tools .filter-tabs button.active { color: #60468a; background: #eae3f3; }
+.daily-tools .filter-tabs button span { color: inherit; font-size: 12px; }
+.daily-tools .search-box { flex: 0 1 255px; }
+.daily-tools input::-webkit-search-cancel-button { display: none; }
+.daily-tools input::placeholder { color: #847d8e; letter-spacing: normal; }
+.daily-group { --ink: #654e8b; --tint: #eee9f5; margin-bottom: 32px; }
+.daily-group.topic-1 { --ink: #306d64; --tint: #e4efec; }
+.daily-group.topic-2 { --ink: #3e6482; --tint: #e5edf5; }
+.daily-group h2 {
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 7px;
+  margin: 0;
+  padding: 13px 18px;
+  background: var(--tint);
+  color: var(--ink);
+}
+.daily-group h2 span { font-size: 13px; font-weight: 450; margin-left: auto; }
+.daily-group article {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 26px;
+  margin: 0 18px;
+  padding: 20px 0;
+  border-bottom: 1px solid #e4e0e7;
+  overflow-wrap: anywhere;
+}
+.daily-group h3 { margin: 0; font-size: 18px; font-weight: 600; line-height: 1.45; color: #37323f; }
+.daily-group p { margin: 6px 0 0; font-size: 15px; line-height: 1.8; color: #655f6e; }
+.daily-link { gap: 4px; padding: 4px 0; font-size: 14px; font-weight: 550; color: var(--ink); }
+.daily-group a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 1090px) {
+  .daily-tools .search-box { flex: 1 0 100%; }
+  .daily-tools { gap: 12px; margin: 20px 0; }
+}
+@media (max-width: 620px) {
+  .daily-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .daily-heading h1 { font-size: 26px; }
+  .daily-date select { padding: 6px 28px 6px 10px; }
+  .daily-tools .filter-tabs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; width: 100%; }
+  .daily-tools .filter-tabs button { justify-content: space-between; font-size: 13px; padding: 9px 8px; gap: 4px; }
+  .daily-tools .search-box input { font-size: 16px; }
+  .daily-tools .search-box input::placeholder { font-size: 14px; }
+  .daily-group h2 { padding: 12px; }
+  .daily-group article { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 17px 0 12px; margin: 0 5px; }
+  .daily-group h3 { font-size: 17px; }
+  .daily-link { justify-self: start; padding: 7px 0; }
+}

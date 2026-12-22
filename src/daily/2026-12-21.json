@@ -1,0 +1,74 @@
+[
+  {
+    "category": "机器人与具身智能",
+    "id": "2612.29867",
+    "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+    "summary": "Drift-WAM 让视频分支对齐真实未来的特征、动作分支一步生成动作，在 RoboTwin 2.0 上每段动作耗时 45.5 毫秒，成功率达 92.6%。"
+  },
+  {
+    "category": "机器人与具身智能",
+    "id": "2612.29539",
+    "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+    "summary": "STAGE-WAM 从任务的不同阶段生成短轨迹来复习旧技能，在 LIBERO 上比从头回放整段任务更能缓解遗忘。"
+  },
+  {
+    "category": "机器人与具身智能",
+    "id": "2612.29589",
+    "title": "ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation",
+    "summary": "ShadowMimic 用同一个冻结的动力学模型补偿控制延迟并从动作日志估计硬件变化，让 G1 在胸前增加负重后仍能完成踢腿。"
+  },
+  {
+    "category": "机器人与具身智能",
+    "id": "2612.29869",
+    "title": "DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs",
+    "summary": "DexPrism 在训练时用示范中的后续画面教策略预判手臂和手指的运动、修正动作速度，部署时无需未来帧。"
+  },
+  {
+    "category": "人工智能算法",
+    "id": "2612.29520",
+    "title": "Post-training World Models for Control",
+    "summary": "研究者用规划任务的表现直接优化预训练好的 JEPA 世界模型，在相同规划预算下，四个仿真环境的平均成功率从 67% 提高到 88%。"
+  },
+  {
+    "category": "人工智能算法",
+    "id": "2612.29612",
+    "title": "Action-coordinate world models for precise control from offline data",
+    "summary": "研究者把目标设为潜在空间的原点，让动作在这个空间里产生线性位移，从而仅用离线数据就能学出精确定位的控制策略。"
+  },
+  {
+    "category": "人工智能算法",
+    "id": "2612.29615",
+    "title": "Selecting Weight Decay Parameters in a Single Pass",
+    "summary": "算法在梯度下降过程中交替更新模型和权重衰减系数，一次训练就能寻找满足损失要求的最大正则化强度。"
+  },
+  {
+    "category": "人工智能算法",
+    "id": "2612.29715",
+    "title": "Optimizers through the Lens of Fixed-Point Iterations",
+    "summary": "研究者用不动点迭代统一描述多种动量方法，并提出对动量再次累积动量的 M2 优化器，在大模型训练中验证了效果。"
+  },
+  {
+    "category": "大模型与多模态",
+    "id": "2612.29567",
+    "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
+    "summary": "TriAD 只训练可切换的低秩适配器和独立的归一化参数，就让同一个冻结的语言模型支持自回归生成、扩散生成和自推测解码。"
+  },
+  {
+    "category": "大模型与多模态",
+    "id": "2612.30355",
+    "title": "Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging",
+    "summary": "Native Sparse DeltaNet 将循环记忆按 4 KiB 分页，每个词元只更新选中的页面，以减少显存访问开销并增强长文本检索能力。"
+  },
+  {
+    "category": "大模型与多模态",
+    "id": "2612.30244",
+    "title": "DAMG: Difficulty-Aware Model Growth for Efficient Large Language Model Pre-Training",
+    "summary": "DAMG 在增加模型深度和宽度的同时逐步引入更难的样本，实验中达到相同验证损失所需的计算量比从头训练少 42.5%。"
+  },
+  {
+    "category": "大模型与多模态",
+    "id": "2612.29871",
+    "title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
+    "summary": "研究者让五道数学题共享一个回答预算，模型自行分配推理长度，在 GSM8K-Quiz 上以相近的准确率节省了约一半的词元。"
+  }
+]

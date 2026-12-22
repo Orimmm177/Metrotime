@@ -7,8 +7,8 @@
     "dev": "vite --host 127.0.0.1",
     "build": "npm run validate && tsc -b && vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "validate": "node scripts/validate-papers.mjs",
-    "test": "node --test scripts/validate-papers.test.mjs"
+    "validate": "node scripts/validate-daily.mjs && node scripts/validate-papers.mjs",
+    "test": "node --test scripts/*.test.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
